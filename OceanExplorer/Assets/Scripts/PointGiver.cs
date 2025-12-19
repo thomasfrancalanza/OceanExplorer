@@ -8,10 +8,8 @@ public class PointGiver : MonoBehaviour
     {
         Player player = collision.gameObject.GetComponent<Player>();
 
-        if (player != null)
-        {
-            FindFirstObjectByType<GameSession>().AddToScore(scoreValue);
-            Destroy(gameObject);
-        }
+        FindFirstObjectByType<GameSession>().AddToScore(scoreValue);
+        Destroy(gameObject);
     }
 }
+    

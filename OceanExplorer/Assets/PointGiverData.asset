@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae21d59642d699345ba81c5ef73bfdf7, type: 3}
   m_Name: PointGiverData
   m_EditorClassIdentifier: 
-  pointGiverPrefab: {fileID: 0}
-  minSpawnTime: 0
-  maxSpawnTime: 0
+  pointGiverPrefab: {fileID: 9008132367484350021, guid: 9a20c9236286ec6409672750386137a4, type: 3}
+  minSpawnTime: 3
+  maxSpawnTime: 10
