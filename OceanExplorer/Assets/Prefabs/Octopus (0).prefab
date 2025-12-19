@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4929298656860959852}
   - component: {fileID: 1129054889519032845}
   - component: {fileID: 6592007256508517405}
+  - component: {fileID: -3420466752692997711}
   m_Layer: 0
   m_Name: Octopus (0)
   m_TagString: Untagged
@@ -100,3 +101,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d86cd88b42236af4e9bc08a1c2f4c859, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &-3420466752692997711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1626494028647734452}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3012a81c00bfe8a4197baf862aa260c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damage: 2
