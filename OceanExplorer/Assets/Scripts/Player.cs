@@ -8,14 +8,15 @@ public class Player : MonoBehaviour
 
     [SerializeField] int health = 100;
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         DamageDealer dd = collision.gameObject.GetComponent<DamageDealer>();
-        health -= dd.GetDamage();
-        dd.Hit(); //destroy the damage dealer object (laser)
+            health -= dd.GetDamage();
+            dd.Hit(); 
     }
 
-        Vector2 playerPosition;
+
+    Vector2 playerPosition;
 
     Camera mainCamera;
 
@@ -47,6 +48,11 @@ public class Player : MonoBehaviour
         }
 
         transform.position = mainCamera.ViewportToWorldPoint(viewportPosition);
+    }
+
+    public int GetHealth()
+    {
+        return health;
     }
 
     void Update()

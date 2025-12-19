@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: -1794800232935090968}
   - component: {fileID: -4184209847378456226}
   - component: {fileID: 8001504728667215798}
+  - component: {fileID: -9001308472348995521}
   m_Layer: 0
   m_Name: Squid (3)
   m_TagString: Untagged
@@ -180,3 +181,19 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 8.409999, y: 4.5699997}
   m_Direction: 0
+--- !u!114 &-9001308472348995521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2519115056869513159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c4d0fad302c3a847bc3f0139707e0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  minimumTimeBetweenShots: 0.2
+  maximumTimeBetweenShots: 3
+  shotCounter: 0
+  projectilePrefab: {fileID: 1966483959122655384, guid: f8d04771de5c1ea468af78e1b96f9f0d, type: 3}
