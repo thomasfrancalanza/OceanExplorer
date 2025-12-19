@@ -119,6 +119,24 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &387133431 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6981798440495486221, guid: 681e7b6497620bd408a980bc8d79b104, type: 3}
+  m_PrefabInstance: {fileID: 1422074383}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &387133434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387133431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef5cd8f8083367f42b4dffd8662a1077, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 10
 --- !u!1001 &1422074383
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -174,7 +192,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6981798440495486221, guid: 681e7b6497620bd408a980bc8d79b104, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 387133434}
   m_SourcePrefab: {fileID: 100100000, guid: 681e7b6497620bd408a980bc8d79b104, type: 3}
 --- !u!1001 &3249906374214293918
 PrefabInstance:
