@@ -1,16 +1,16 @@
 fileFormatVersion: 2
-guid: 4c10e874297806244a20a510fc425336
+guid: 34ac78bc954410a4caf7abfa65306b8d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3452003437791708593
-    second: Rock_0
+      213: -371740909335319690
+    second: Pufferfish_0
   - first:
-      213: 709247535313551666
-    second: Rock_1
+      213: 83131122054123967
+    second: Pufferfish_1
   - first:
-      213: 1013366739975189944
-    second: Rock_2
+      213: -9098394080347696226
+    second: Pufferfish_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -106,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Rock_0
+      name: Pufferfish_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 981
-        width: 6
-        height: 43
+        x: 80
+        y: 315
+        width: 841
+        height: 457
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -121,20 +121,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1b5800156daf7ef20800000000000000
-      internalID: 3452003437791708593
+      spriteID: 67b669ecc9f47daf0800000000000000
+      internalID: -371740909335319690
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Rock_1
+      name: Pufferfish_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 6
-        height: 982
+        x: 630
+        y: 319
+        width: 11
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,20 +143,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2318f2820e0c7d900800000000000000
-      internalID: 709247535313551666
+      spriteID: fb1d0d7a057572100800000000000000
+      internalID: 83131122054123967
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Rock_2
+      name: Pufferfish_2
       rect:
         serializedVersion: 2
-        x: 647
-        y: 389
-        width: 889
-        height: 635
+        x: 708
+        y: 318
+        width: 17
+        height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -165,8 +165,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8b5ba635ea3301e00800000000000000
-      internalID: 1013366739975189944
+      spriteID: e93db5e0ac20cb180800000000000000
+      internalID: -9098394080347696226
       vertices: []
       indices: 
       edges: []
@@ -185,9 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Rock_0: 3452003437791708593
-      Rock_1: 709247535313551666
-      Rock_2: 1013366739975189944
+      Pufferfish_0: -371740909335319690
+      Pufferfish_1: 83131122054123967
+      Pufferfish_2: -9098394080347696226
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

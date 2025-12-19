@@ -1,10 +1,22 @@
 fileFormatVersion: 2
-guid: 46588e9321826714cb8d2834ac2a5f97
+guid: 4c0b231c7ed4ec440b5085a66e49a790
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5746764926269108267
-    second: Shark_0
+      213: -5743924113015773869
+    second: Electric Eel_0
+  - first:
+      213: -8253893474842847367
+    second: Electric Eel_1
+  - first:
+      213: -288304295789465256
+    second: Electric Eel_2
+  - first:
+      213: 7426314048190323938
+    second: Electric Eel_3
+  - first:
+      213: 7323045786000789525
+    second: Electric Eel_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +112,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Shark_0
+      name: Electric Eel_0
       rect:
         serializedVersion: 2
-        x: 504
-        y: 367
-        width: 539
-        height: 291
+        x: 151
+        y: 247
+        width: 698
+        height: 556
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +127,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b20b1f5b04c90cf40800000000000000
-      internalID: 5746764926269108267
+      spriteID: 355e4eaa37b7940b0800000000000000
+      internalID: -5743924113015773869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric Eel_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 583
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977d31a9d97447d80800000000000000
+      internalID: -8253893474842847367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric Eel_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 532
+        width: 7
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851ff3e35ccbffbf0800000000000000
+      internalID: -288304295789465256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric Eel_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 343
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec90e0d7419f0760800000000000000
+      internalID: 7426314048190323938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric Eel_4
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 211
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5109f7cd75fa0a560800000000000000
+      internalID: 7323045786000789525
       vertices: []
       indices: 
       edges: []
@@ -135,7 +235,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Shark_0: 5746764926269108267
+      Electric Eel_0: -5743924113015773869
+      Electric Eel_1: -8253893474842847367
+      Electric Eel_2: -288304295789465256
+      Electric Eel_3: 7426314048190323938
+      Electric Eel_4: 7323045786000789525
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
