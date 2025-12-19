@@ -16,4 +16,4 @@ MonoBehaviour:
   pathPrefab: {fileID: 8011240490098588881, guid: 12d432d940d68124492a45aa7cbd11c7, type: 3}
   timeBetweenSpawns: 0.5
   numberOfEnemies: 5
-  enemyMoveSpeed: 2
+  enemyMoveSpeed: 3
