@@ -12,7 +12,6 @@ public class ScoreDisplay : MonoBehaviour
 
     void Update()
     {
-        scoreText.text =
-            "Score: " + FindFirstObjectByType<GameSession>().GetScore();
+        scoreText.text ="Score: " + FindFirstObjectByType<GameSession>().GetScore();
     }
 }

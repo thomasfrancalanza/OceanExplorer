@@ -5,6 +5,8 @@ public class PointGiverSpawner : MonoBehaviour
 {
     public PointGiverData data;
 
+    public int spawnedCount = 0;
+
     void Start()
     {
         StartCoroutine(SpawnRoutine());
@@ -14,11 +16,12 @@ public class PointGiverSpawner : MonoBehaviour
     {
         for (int i = 0; i < 10; i++)
         {
-            float waitTime = Random.Range(data.minSpawnTime,data.maxSpawnTime);
+            float waitTime = Random.Range(data.minSpawnTime, data.maxSpawnTime);
 
             yield return new WaitForSeconds(waitTime);
 
-            Instantiate(data.pointGiverPrefab,transform.position,Quaternion.identity);
+            Instantiate(data.pointGiverPrefab, transform.position, Quaternion.identity);
+            spawnedCount++;
         }
     }
 }
