@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemyPrefab: {fileID: 1626494028647734452, guid: f112b4077e8156a488500b7461d863e0, type: 3}
   pathPrefab: {fileID: 8011240490098588881, guid: 12d432d940d68124492a45aa7cbd11c7, type: 3}
-  timeBetweenSpawns: 0.5
+  timeBetweenSpawns: 0.75
   numberOfEnemies: 5
-  enemyMoveSpeed: 3
+  enemyMoveSpeed: 5
