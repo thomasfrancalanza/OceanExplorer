@@ -6,7 +6,16 @@ public class Player : MonoBehaviour
 {
     [SerializeField] float speed = 10f;
 
-    Vector2 playerPosition;
+    [SerializeField] int health = 100;
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        DamageDealer dd = collision.gameObject.GetComponent<DamageDealer>();
+        health -= dd.GetDamage();
+        dd.Hit(); //destroy the damage dealer object (laser)
+    }
+
+        Vector2 playerPosition;
 
     Camera mainCamera;
 
