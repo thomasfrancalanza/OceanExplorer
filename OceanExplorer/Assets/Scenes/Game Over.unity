@@ -810,7 +810,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4271756767894837016, guid: e75058b036316c04389dd4edf84f8917, type: 3}
       propertyPath: m_Name
-      value: StartMenuCanvas
+      value: GameOver Canvas
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
